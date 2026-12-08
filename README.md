@@ -1,5 +1,14 @@
 # A11yP1
 
+Projeto desenvolvido durante o curso [Angular: design de componentes com acessibilidade](https://cursos.alura.com.br/course/angular-introducao-componentes-acessibilidade) da Alura.
+
+## Sobre o curso
+
+- Aprenda a utilizar leitores de tela
+- Entenda e aplique regras da WCAG
+- Avance no uso de diretivas
+- Integre o seu componente com Reactive Forms
+
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 10.1.0.
 
 ## Development server
