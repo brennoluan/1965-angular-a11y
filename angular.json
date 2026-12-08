@@ -123,6 +123,10 @@
           }
         }
       }
-    }},
-  "defaultProject": "a11y-p1"
+    }
+  },
+  "defaultProject": "a11y-p1",
+  "cli": {
+    "analytics": "5d53862a-e767-4d43-9e2d-591d2fea07cc"
+  }
 }
