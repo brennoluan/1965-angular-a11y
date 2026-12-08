@@ -22,6 +22,7 @@ import { UniqueIdService } from '../../services/unique-id/unique-id.service';
   ],
 })
 export class YesNoButtonGroupComponent implements OnInit, ControlValueAccessor {
+  @Input() disabled = false;
   @Input() value: string = null;
   @Input() label: string = '';
   @Output() valueChange = new EventEmitter<string>();
@@ -51,7 +52,7 @@ export class YesNoButtonGroupComponent implements OnInit, ControlValueAccessor {
   }
 
   setDisabledState?(isDisabled: boolean): void {
-    throw new Error('Method not implemented.');
+    this.disabled = isDisabled;
   }
 
   activate(value: string): void {
